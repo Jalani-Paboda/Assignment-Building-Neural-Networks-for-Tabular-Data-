@@ -1,4 +1,4 @@
-# Neural Network for Tabular Data (PyTorch)
+# Neural Network for Tabular Data 
 
 A machine learning project that implements a feedforward neural network
 to classify structured (tabular) data using PyTorch.
